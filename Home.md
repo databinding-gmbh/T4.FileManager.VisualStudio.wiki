@@ -38,4 +38,3 @@ Install-Package T4.FileManager.VisualStudio
 ## Other infos
 
 - [Generated file infos as json](generated-file-infos-as-json)
-- 
