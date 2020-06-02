@@ -1,6 +1,6 @@
-_FileManager steps_
+[Install nuget package](home)
 
--  [Onstall nuget package](home)
+_FileManager steps_
 
 1. [Include to text template](include-to-text-template)
 2. [Create instance](create-instance)
