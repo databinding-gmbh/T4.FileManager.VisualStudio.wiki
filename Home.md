@@ -1,5 +1,3 @@
-![Build Status](https://dev.azure.com/databinding/Building%20Blocks/_apis/build/status/T4.FileManager?branchName=master) [![Nuget](https://img.shields.io/nuget/v/T4.FileManager.VisualStudio)](https://www.nuget.org/packages/T4.FileManager.VisualStudio/)
-
 # Requirements
 
 - Visual Studio 2017 or Visual Studio 2019
