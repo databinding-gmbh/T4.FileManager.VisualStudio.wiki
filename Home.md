@@ -30,13 +30,13 @@ Install-Package T4.FileManager.VisualStudio
 
 ## Usage
 
-1. [Include to text template](include-to-text-template.md)
-2. [Create instance](create-instance.md)
-3. [Start or create file](start-or-create-file.md)
-4. [Add header to files](add-header-to-files.md)
-5. [Proceed to generate files](proceed-to-generate-files.md)
-6. [Features](features.md)
+1. [Include to text template](include-to-text-template)
+2. [Create instance](create-instance)
+3. [Start or create file](start-or-create-file)
+4. [Add header to files](add-header-to-files)
+5. [Proceed to generate files](proceed-to-generate-files)
+6. [Features](features)
 
 ## Other infos
 
-- [Generated file infos as json](generated-file-infos-as-json.md)
+- [Generated file infos as json](generated-file-infos-as-json)
