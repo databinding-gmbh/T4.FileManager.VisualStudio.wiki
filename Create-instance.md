@@ -11,4 +11,4 @@ var fileManager = T4FileManager.Create(this);
 ```
 
  *Old version: TemplateFileManager.Create(this)*
-
+ 
