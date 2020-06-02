@@ -1,5 +1,3 @@
-# Create instance
-
 Create instance of T4.FileManager.
 
 ```

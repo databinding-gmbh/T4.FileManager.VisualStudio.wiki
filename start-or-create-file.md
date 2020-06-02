@@ -1,5 +1,3 @@
-# Start or create file
-
 ```
 fileManager.CreateNewFile(filename, projectname, subfolders, properties);
 ```

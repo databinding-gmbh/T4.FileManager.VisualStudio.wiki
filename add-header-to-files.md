@@ -1,5 +1,3 @@
-# Add header to files
-
 If you want to add a header to your files, you can set it once and it will be added to all your generated files.
 
 At first, you need to start the header.
