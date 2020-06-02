@@ -1,4 +1,4 @@
-[Install nuget package](home)
+[Getting started](home)
 
 _FileManager steps_
 
