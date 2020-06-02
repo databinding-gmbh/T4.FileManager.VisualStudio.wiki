@@ -2,7 +2,7 @@
 
 If you want to get automatically the namespace of your current file, you can use following code for standard C\# code namespace.
 
-```c#
+```
 fileManager.GetNamespaceForCSharpCode();
 ```
 
