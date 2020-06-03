@@ -1,10 +1,3 @@
----
-author: Thierry Iseli
-date: 03.06.2020
-title: T4 FileManager Visual Studio
-subtitle: Documentation
----
-
 # First steps
 
 ## Requirements
